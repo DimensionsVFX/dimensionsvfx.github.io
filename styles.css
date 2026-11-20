@@ -2,7 +2,7 @@
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:var(--ink);color:var(--bone);font:300 16px/1.6 Manrope,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 a{color:inherit}h1,h2,h3{font-family:'Instrument Serif',Georgia,serif;font-weight:400;line-height:1.05;text-transform:lowercase}
-h1{font-size:clamp(40px,7vw,104px);font-style:italic}h2{font-size:clamp(26px,3.4vw,44px)}h3{font-size:24px}
+h1{font-size:clamp(36px,5.4vw,84px);font-style:italic}h2{font-size:clamp(26px,3.4vw,44px)}h3{font-size:24px}
 :focus-visible{outline:2px solid var(--ember);outline-offset:3px}
 .top{position:fixed;inset:0 0 auto;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:18px var(--pad);background:linear-gradient(var(--ink),transparent)}
 .logo{text-decoration:none;font:italic 26px 'Instrument Serif',serif}.logo i{color:var(--ember)}
